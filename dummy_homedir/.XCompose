@@ -1,8 +1,10 @@
 <Multi_key> <e><H> : "🤍" # white heart
-<Multi_key> <e><a> : ":3"
+<Multi_key> <e><T> : "™"
+<Multi_key> <e><a> : "😇"
 <Multi_key> <e><c> : "🤡"
 <Multi_key> <e><e> : "👀"
 <Multi_key> <e><h> : "💛" # gold heart
+<Multi_key> <e><k> : ":3"
 <Multi_key> <e><l> : "👍️"
 <Multi_key> <e><n> : "❌"
 <Multi_key> <e><p> : "🥳"
@@ -11,7 +13,6 @@
 <Multi_key> <e><w> : "🌎"
 <Multi_key> <e><x> : "☧"
 <Multi_key> <e><y> : "✔️"
-<Multi_key> <e><T> : "™"
+<Multi_key> <m><l><s> : "~/.local/share/"
 <Multi_key> <r><m> : "/run/media/chymera/"
 <Multi_key> <v><t><p> : "/var/tmp/portage/"
-<Multi_key> <m><l><s> : "~/.local/share/"

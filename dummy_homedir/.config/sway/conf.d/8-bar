@@ -8,6 +8,9 @@ bar {
 	# The default just shows the current date and time.
 	#status_command while ~/.config/sway/status.sh; do sleep 29; done
 	swaybar_command waybar
+	# default to swaybar if waybar is not present
+	#swaybar_command bash -c 'command -v waybar && exec waybar "$@" || exec swaybar "$@"' _
+	#swaybar_command bash -c 'command -v waybar && exec waybar || exec swaybar'
 
 	colors {
 		background $bar_color
