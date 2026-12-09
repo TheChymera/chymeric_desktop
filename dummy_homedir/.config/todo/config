@@ -1,0 +1,3 @@
+export TODO_DIR="$HOME/.local/share/todo"
+export TODOTXT_DATE_ON_ADD=1
+export TODOTXT_PRESERVE_LINE_NUMBERS=0
