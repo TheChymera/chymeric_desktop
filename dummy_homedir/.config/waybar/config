@@ -37,9 +37,7 @@
 			// "1": "",
 			// "2": "",
 			// "2": "",
-			// "2": "",
 			// "2": "",
-			// "2": "",
 			"0": "",
 			"1": "1",
 			"2": "2",
@@ -56,12 +54,11 @@
 			"12-mail": "",
 			"13-chat": "",
 			"14-chat": "",
-			"15-media": "",
+			"15-media": "",
 			"16-fin": "󰠟",
 			//"14-chat": "",
 			//"14-chat": "",
 			//"14-chat": "",
-			// "12-media": "",
 			//"12-media": "",
 			//"12-media": "",
 			//"12-media": "",
@@ -81,7 +78,7 @@
 		"tooltip": false,
 		"rewrite": {
 			"(.*) — Mozilla Firefox": " $1",
-			"(.*) - Inkscape": " $1",
+			"(.*) - Inkscape": "󰫨 $1",
 			// We do this in bashrc, but also need it for kitty, since it does not take the terminal title up from PS1
 			"(.*)/run/media/chymera/*(.*)": "$1  $2",
 			//"(.*) - Inkscape": " $1",
@@ -219,7 +216,7 @@
 		// "format-critical": "{temperatureC}°C {icon}",
 		"format": "{temperatureC}",
 		//"format": "{temperatureC}°C {icon}",
-		"format-icons": ["", "", ""]
+		"format-icons": ["", "", ""]
 	},
 	"backlight": {
 		// "device": "acpi_video1",
@@ -241,7 +238,7 @@
 			"critical": 10
 		},
 		"format": "{icon}",
-		"format-charging": "{capacity}% ",
+		"format-charging": "{capacity}% 󰂄",
 		// "format-plugged": "{capacity}% ",
 		"format-plugged": "",
 		"format-time":"{H}:{M}",
@@ -269,8 +266,8 @@
 		"format-muted": "00 {icon}",
 		"format-icons": {
 			"headphone": "",
-			"hands-free": "",
-			"headset": "",
+			"hands-free": "",
+			"headset": "",
 			"phone": "",
 			"portable": "",
 			"car": "",
